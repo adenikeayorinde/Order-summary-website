@@ -1,0 +1,97 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  background-image: url('images/pattern-background-desktop.svg');
+  background-size: cover;
+  background-position: fixed; 
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container{
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  width: 400px
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.heading1 {
+  padding: 20px;
+}
+
+.heading1 h1{
+  margin: 0;
+  font-size: 1.5em;
+  color: #333;
+}
+
+.heading1 p {
+  margin: 10px 0;
+  color: #777;
+}
+.heading2 {
+    background-color:aliceblue;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 80%;
+    margin-left: 10%;
+    padding: 10px;
+}
+.heading2 p{
+    color: #777;
+}
+.music-image{
+    margin-right: 10px ;
+}
+
+.annual{
+    margin-left: 30px;
+}
+.change{
+    margin-left: 50px;
+
+}
+.heading3 {
+  background-color: rgb(14, 24, 249);
+  margin-top: 20px;
+  margin-left: 10%;
+  margin-bottom: 20px;
+  width: 80%;
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgb(44, 51, 184);
+  align-content: center;
+
+}
+
+.heading3 a {
+ color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+.heading4{
+    font: bold;
+    color: #7a85b9;
+    margin-bottom: 30px;
+    margin-top: 20px; 
+}
